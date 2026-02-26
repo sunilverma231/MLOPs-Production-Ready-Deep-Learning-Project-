@@ -9,6 +9,8 @@ conda create -n chest python=3.8 -y
 ``` 
 ```bash 
 conda activate chest 
+```
 
-``` bash 
+```bash 
 pip install -r requirements.txt 
+```
